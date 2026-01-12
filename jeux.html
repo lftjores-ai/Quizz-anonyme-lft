@@ -1,0 +1,57 @@
+---
+
+```html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Modes de Jeu</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      background-color: #fff3e0;
+      padding: 20px;
+      text-align: center;
+    }
+    h1 {
+      color: #e65100;
+    }
+    .mode {
+      background-color: #ffe0b2;
+      border: 2px solid #ff9800;
+      border-radius: 10px;
+      margin: 15px auto;
+      padding: 20px;
+      max-width: 300px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .mode:hover {
+      background-color: #ffcc80;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Choisis un mode de jeu</h1>
+
+  <div class="mode" onclick="location.href='quizz.html'">
+    🎯 Créer un Quizz pour tes amis
+  </div>
+
+  <div class="mode" onclick="location.href='anonyme.html'">
+    🕵️ Écrire anonymement à quelqu’un
+  </div>
+
+  <div class="mode" onclick="location.href='groupe.html'">
+    👥 Créer un groupe par surnoms
+  </div>
+
+  <div class="mode" onclick="location.href='solo.html'">
+    🎮 Mode Solo - Joue seul
+  </div>
+
+</body>
+</html>
+```

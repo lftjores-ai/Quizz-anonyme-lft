@@ -1,0 +1,67 @@
+```html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Connexion Admin</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; margin-top: 100px; }
+    input[type="password"], button { padding: 10px; margin: 10px; width: 200px; }
+  </style>
+</head>
+<body>
+  <h2>Accès réservé</h2>
+  <p>Entrer le mot de passe pour accéder à l'espace admin</p>
+  <input type="password" id="password" placeholder="Mot de passe">
+  <br>
+  <button onclick="checkPassword()">Valider</button>
+
+  <script>
+    function checkPassword() {
+      const pass = document.getElementById("password").value;
+      if (pass === "lft241@51") {
+        window.location.href = "admin.html";
+      } else {
+        alert("Mot de passe incorrect");
+      }
+    }
+  </script>
+</body>
+</html>
+```
+
+---
+
+2. *admin.html* (Ton espace de gestion des codes)
+
+```html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Espace Admin</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    h2 { color: #333; }
+    label, input, textarea { display: block; margin: 10px 0; width: 100%; max-width: 400px; }
+    textarea { height: 100px; }
+[12/01 à 21:47] ChatGPT: </style>
+</head>
+<body>
+  <h2>Espace Admin - Gestion des Codes</h2>
+  
+  <label>Code journalier :</label>
+  <input type="text" placeholder="Ex: 1234">
+
+  <label>Code hebdomadaire :</label>
+  <input type="text" placeholder="Ex: ABCD567">
+
+  <label>Code mensuel :</label>
+  <input type="text" placeholder="Ex: PREMIUM2024">
+
+  <button>Enregistrer</button>
+
+  <p>(Section fictive, le stockage nécessite un back-end pour être fonctionnel)</p>
+</body>
+</html>
+```

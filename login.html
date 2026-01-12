@@ -1,0 +1,33 @@
+```html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Connexion Admin</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; margin-top: 100px; }
+    input[type="password"], button { padding: 10px; margin: 10px; width: 200px; }
+  </style>
+</head>
+<body>
+  <h2>Accès réservé</h2>
+  <p>Entrer le mot de passe pour accéder à l'espace admin</p>
+  <input type="password" id="password" placeholder="Mot de passe">
+  <br>
+  <button onclick="checkPassword()">Valider</button>
+
+  <script>
+    function checkPassword() {
+      const pass = document.getElementById("password").value;
+      if (pass === "lft241@51") {
+        window.location.href = "admin.html";
+      } else {
+        alert("Mot de passe incorrect");
+      }
+    }
+  </script>
+</body>
+</html>
+```
+
+---

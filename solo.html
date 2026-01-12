@@ -1,0 +1,97 @@
+---
+
+```html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mode Solo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #e8f5e9;
+      padding: 20px;
+      text-align: center;
+    }
+    h1 {
+      color: #2e7d32;
+    }
+    .question {
+      background-color: #c8e6c9;
+      border-radius: 10px;
+      padding: 20px;
+      margin: 20px auto;
+      max-width: 500px;
+    }
+    .answers button {
+      display: block;
+      margin: 10px auto;
+      padding: 10px 20px;
+      background-color: #66bb6a;
+      border: none;
+      border-radius: 5px;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .answers button:hover {
+      background-color: #43a047;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Mode Solo - Quiz</h1>
+
+  <div class="question" id="questionBox">
+    <p id="questionText">Chargement...</p>
+    <div class="answers" id="answersBox"></div>
+  </div>
+
+  <script>
+    const questions = [
+      {
+        q: "Quel est ton plus grand rêve ?",
+        a: ["Voyager le monde", "Devenir riche", "Trouver l’amour", "Être célèbre"]
+[12/01 à 18:11] ChatGPT: },
+      {
+        q: "Quelle est ta boisson préférée ?",
+        a: ["Eau", "Soda", "Jus", "Thé"]
+      },
+      {
+        q: "Tu préfères...",
+        a: ["Soirée tranquille", "Fête folle", "Lecture", "Jeux vidéo"]
+      }
+    ];
+
+    let current = 0;
+
+    function showQuestion() {
+      const question = questions[current];
+      document.getElementById("questionText").innerText = question.q;
+      const answersBox = document.getElementById("answersBox");
+      answersBox.innerHTML = "";
+      question.a.forEach(answer => {
+        const btn = document.createElement("button");
+        btn.innerText = answer;
+        btn.onclick = () => nextQuestion();
+        answersBox.appendChild(btn);
+      });
+    }
+
+    function nextQuestion() {
+      current++;
+      if (current < questions.length) {
+        showQuestion();
+      } else {
+        document.getElementById("questionBox").innerHTML = "<h2>Fin du quiz !</h2><p>Tu peux recommencer ou changer de mode.</p>";
+      }
+    }
+
+    showQuestion();
+  </script>
+
+</body>
+</html>
+```
